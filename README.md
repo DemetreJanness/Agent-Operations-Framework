@@ -1,12 +1,24 @@
 # Agent Operations
 
-**A portable governance starter for human-led, multi-agent projects.** Use it to give AI assistants, agents, helpers, and human collaborators a shared operating framework instead of reinventing team coordination in every project.
+**A portable governance starter for human-led, multi-agent projects.** Start with a charter before development. Use it to give AI assistants, agents, helpers, and human collaborators a shared operating framework instead of reinventing team coordination in every project.
 
 Created by [@DemetreJanness](https://github.com/DemetreJanness).
 
 Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE).
 
 > **Review candidate.** This is a proposed template, not an activated agent configuration. It cannot grant access, bypass a platform's requirements, launch agents automatically, or guarantee that a platform reads its instructions. Existing private project rules and approvals remain unchanged until their owners adopt a reviewed revision.
+
+## Start here
+
+Paste this into an authorized assistant:
+
+```text
+Let's start a charter https://github.com/DemetreJanness/Agent-Operations-Framework
+```
+
+The assistant should read [START.md](START.md), verify its actual capabilities, ask for the project name and goal, and propose a root charter and suitable team. Review and approve the proposal before work begins. A URL is not a universal installer; an assistant without access can use the supplied files and a manual handoff.
+
+For an existing project, preserve approved rules and adopt a root charter only after resolving conflicts. For an area under an existing charter, use a [sub-charter](SUB-CHARTER.example.md). Add an area lead by asking in normal conversation. Use [shared custody](CUSTODY.example.md) for all accepted changes.
 
 ## What this framework does
 
@@ -91,13 +103,14 @@ If the assistant cannot verify the required files or role, resolve that specific
 
 ## 3. Define a team
 
-Choose the smallest team that can meet the goal. Roles are capabilities, not fixed personalities or identities. An individual assistant may cover multiple roles when appropriate, but there must still be one accountable owner for each task.
+Choose the smallest team that can meet the goal. For a large project, assign leads to distinct areas under one integration authority. Each area may propose an inherited sub-charter, with bounded helpers and independent review. Use a shared ledger rather than independent competing sources. Roles are capabilities, not fixed personalities or identities. An individual assistant may cover multiple roles when appropriate, but there must still be one accountable owner for each task.
 
 | Suggested role | Responsibility |
 |---|---|
 | Human owner | Sets direction, decides scope, approves consequential decisions. |
 | Coordinator | Routes requests across authorized projects and maintains handoffs. |
-| Project lead | Owns delivery, blockers, priorities and release readiness. |
+| Project integration lead | Owns overall delivery, blockers, priorities and accepted integration. |
+| Area lead | Owns an approved domain; may propose a bounded sub-charter. |
 | Specialist | Owns a bounded domain, such as research, design, implementation or data quality. |
 | Independent reviewer | Checks the evidence against acceptance criteria and identifies unresolved risks. |
 | Recovery/custody owner | Ensures source, required evidence and recoverable backups are retained. |
@@ -140,7 +153,9 @@ This example is a template, not evidence of an actual test. A receipt records wh
 ## 5. Coordinate efficiently
 
 - Give each agent one clear task, its input/source, the expected result, constraints and where to return it.
-- Use parallel work for genuinely independent tasks; use one lead to integrate and resolve conflicts.
+- Use parallel work for genuinely independent tasks; use one integration authority to resolve conflicts and protect accepted source.
+- “Go wide” proposes bounded sub-charters and helpers only when approved and supported. Record the parent, current baseline, task owner, reviewer and evidence.
+- Record actual contributing human and AI authorship without inventing identities. See AGENTS.md and CUSTODY.example.md.
 - Avoid repeating already-passed checks unless a change warrants regression testing.
 - Prefer actual usable deliverables and structured evidence over status prose.
 - Have the accountable lead diagnose blockers, delegate when useful, and follow through. Escalate a decision only when the lead cannot safely resolve it.
@@ -177,7 +192,7 @@ Once a public edition exists, contributors can fork it, make a focused change on
 
 **Do I need multiple agents?** No. The same charter works for one assistant, a team, or hybrid human-agent work.
 
-**Does it create or sign agents in?** No. Use the adopting platform's supported mechanisms. Read and verify access before assigning work.
+**Does it create or sign agents in?** The startup protocol proposes a team and uses supported host capabilities after approval. It cannot guarantee automatic setup, sign-in, new agent creation, or installation. If the host cannot create agents, use manual role prompts.
 
 **Can I use a different model or AI provider?** Yes, if authorized and capable of the required workflow. Do not assume equivalent behavior. Verify its actual instruction loading, permissions and outputs.
 
@@ -189,3 +204,8 @@ Once a public edition exists, contributors can fork it, make a focused change on
 
 - [AGENTS.md](AGENTS.md): portable global governance.
 - [PROJECT-CHARTER.example.md](PROJECT-CHARTER.example.md): customizable project setup, accountability and receipt template.
+
+- [START.md](START.md): guided charter entry protocol.
+- [SUB-CHARTER.example.md](SUB-CHARTER.example.md): bounded child charter.
+- [CUSTODY.example.md](CUSTODY.example.md): shared custody and attribution ledger.
+- [ACCEPTANCE.md](ACCEPTANCE.md): portable fictional verification cases.

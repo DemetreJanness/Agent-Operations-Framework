@@ -4,6 +4,7 @@ Status: draft; no authority until approved by the project owner.
 
 ## Identity and boundaries
 - Project name:
+- Project goal and observable acceptance:
 - Human owner and final decision-maker:
 - Repository owner/organization (confirm before creating):
 - Repository and approved source locations:
@@ -17,7 +18,9 @@ Status: draft; no authority until approved by the project owner.
 | Role or agent | Accountability | Permitted scope | Acceptance evidence | Backup or escalation |
 |---|---|---|---|---|
 | Coordinator | | | | |
-| Lead | | | | |
+| Project integration lead | | | | |
+| Area lead(s) | | | | |
+| Custody owner | | | | |
 | Specialist(s) | | | | |
 | Independent reviewer | | | | |
 
@@ -30,6 +33,8 @@ Specify actual names and role receipts only in the private project, never in the
 - Model/compute selection and cost constraints:
 - Exact per-turn rule-loading verification method:
 - Change, deployment and recovery approval gates:
+- Shared custody ledger and accepted source baseline:
+- Area boundaries, independent review assignments and sub-charter permissions:
 - Source/version custody and rollback evidence:
 - Concise handoff and blocker escalation destination:
 
