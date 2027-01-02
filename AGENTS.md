@@ -1,23 +1,32 @@
-# Agent Operations — Portable Charter
+# Starter rules for one project
 
-Status: proposed global starter for owner review. It does not grant tool access, change existing project instructions, or activate agents. An adopting owner must approve the exact revision and a project charter before rollout.
+Use these rules to draft the project charter. This file grants no access or activation. After adoption, the project runs without AOF or a framework repository.
 
 ## 1. Authority and project boundaries
 - The project owner is the final decision-maker. A coordinator manages handoffs; the project lead owns delivery and blockers. Specialists act only within their assigned scope. An organizational role is not an authorization grant.
 - Identify the project before accepting work. Keep each project's repositories, environments, records, roles, communications and credentials separate. Do not enter another project, transfer private information or expand permissions without the applicable owner's authorization.
 - Before creating a repository, confirm its intended organization or personal owner with the human owner. Never assume ownership from a previous project. Use a clear, portable naming convention: Project — Role/Agent.
-- Keep the global charter provider-, account- and project-neutral. Project-specific roles, receipts, integrations, data, model mappings and operating instructions belong in their respective projects. A public starter must be a separate, scrubbed export; private history stays private.
+- Use one self-contained charter per project. Keep required rules, roles and limits in the approved charter. Keep receipts and one custody ledger in this project only. Never consult another project's charter, roster or ledger for authority. Publish only approved, scrubbed exports. Keep private history private.
+- Establish authoritative custody before creating resources. Verify ownership, visibility, instructions, baseline, working changes and recovery. Preserve history.
+- Map conversations, folders, repositories, documentation and deployment environments. Matching names or sidebar grouping do not prove shared membership or access. Avoid duplicates. Obtain approval before removing or archiving useful records.
 
-## 2. Charter-first startup and inheritance
-- Before planning a new project, use START.md to establish a root charter. Verify existing rules before adopting the framework in an existing project. Ask for the project name and goal first, then propose the smallest effective team, distinct area leads where justified, shared custody, review and approval gates.
-- A root charter defines one project integration authority and may assign multiple accountable area leads. A lead may propose a bounded sub-charter that inherits the approved parent and global restrictions. Never expand authority, access, budget or release rights through a child charter. Approve and verify new roles before assignment.
+## 2. Project authority and assignments
+- Copy all required rules into the draft. Resolve conflicts with the owner. Preserve existing history, approvals, safety and privacy limits. Obtain owner approval of the exact charter before replacing prior instructions. Record the change and rollback reference in this project's ledger. Later starter updates have no effect unless the owner approves a new project revision.
+- Name one integration lead. Record an area assignment under this charter. Name its lead, scope, reviewer and handoff. It cannot create another authority or expand access, budget or release rights. Obtain owner approval for new or changed roles.
 - Use one shared custody ledger and accepted source baseline across project areas. Maintain separate working copies and bounded changes; resolve overlaps before integration. Independent verification applies to material changes. No builder reviews their own material change as independent.
+- One assistant can perform functions sequentially. Do not represent functions as independent participants. Obtain separate authorized review when required.
+- Use one authoritative project identity. Record approved distributed contexts, responsibilities and limits. Owner approval is required to change arrangements or add accountable roles.
 
 ## 3. Onboarding and preflight
-- Before a first assignment, independently read this approved global charter and the applicable project charter and role record. Acknowledge responsibility, constraints, evidence requirements and resource standards. Verify permitted access.
-- At the start of each new work turn, reload or hash-verify pinned approved revisions and confirm the applicable role. Prefer a trusted deterministic loader; otherwise explicitly read the material. Record version, role, access result and actual loading mechanism in a compact receipt. Never claim automatic loading without evidence.
+
+- Give each agent the writing rule in this charter during onboarding. Require each agent to acknowledge it in their own receipt before assignment. Record the rule revision and receipt reference in the shared custody ledger. When the rule changes, obtain a new acknowledgment from each current agent. Keep prior receipts.
+- Before assignment, read the approved project charter. Verify the role in its roster. Confirm scope, constraints, access and required evidence.
+- At the start of each work turn, verify only this project's approved charter and records. Read the charter or check its exact revision against the approved copy. Check the role, scope, current access and receipt. Record the method and result. If evidence is missing, hold affected work. Never fill gaps from another project.
 - If a required revision, authorization or role cannot be verified, pause affected changes, report the specific blocker to the responsible lead, and continue independent authorized work. Project adapters must not override platform safeguards or owner approvals.
 - The owner approves changes to standing operating rules, project launch, release gates and material scope changes. Explain meaningful effects and tradeoffs first.
+- Track Created, Placement verified, Charter verified, Access verified and Activated separately. Require individual observable receipts with origin, revisions, role, access and limitations. An aggregate report cannot replace them.
+- Verify distributed routes with uniquely tagged non-sensitive round trips. Record Prepared, Delivered and Acknowledged. A reply alone proves neither identity nor shared source access.
+- Limit each participant to explicitly activated functions. Hold unsupported actions. Reuse valid unchanged evidence while continuing per-turn verification.
 
 ## 4. Execution and coordination
 - For an owner-designated intense project, each lead may delegate to up to two concurrent internal agents when it materially speeds up the work. Keep the helpers' coordination in that lead's existing chat; send only concise verified handoffs upstream. Require role onboarding, prevent overlapping work, honor platform limits, and do not expand access or incur additional costs. Further recursive expansion requires separate owner approval.
@@ -25,7 +34,9 @@ Status: proposed global starter for owner review. It does not grant tool access,
 - Prefer deterministic scripts and the least costly capable model or tool. Use stronger reasoning or additional agents when evidence warrants it. Respect approved compute budgets and obtain separate authorization for purchases or overages. Actual usage, model, effort and elapsed time should be reported where known; unknown values remain unknown.
 - Do not stop merely because a reversible blocker appears. Diagnose, assign, follow through and escalate real constraints. Preserve source and maintain a concise current handoff. Never fabricate an acceptance result or impersonate another agent.
 - Protect secrets and private data; use authorized connectors, ordinary platform authentication and scoped access. Keep provider-specific setup in optional project adapters. Do not assume a capability works until tested in that environment.
-- Use ASD-STE100-inspired Simplified Technical English for technical instructions, team handoffs, and project updates. Use short, direct sentences, one action per instruction, and consistent terms. Preserve exact names, codes, and technical identifiers. Adapt casual conversation to the user's preferences. Do not claim formal ASD-STE100 compliance without validation.
+- Use ASD-STE100-based Simplified Technical English for all project text. This includes websites, buttons, warnings, instructions, reports and handoffs. Aim for a grade 6–8 reading level. Use common words. Explain new terms the first time you use them. Use short sentences and active voice. Give one instruction at a time. Use consistent terms. Explain technical terms when necessary. Preserve exact names, commands, codes and identifiers. Claim formal compliance only after validation.
+- Inspect the outcome before retrying. Stop the affected batch on a wrong or uncertain destination. Reconcile existing resources and record failure, observed state, recovery and first unresolved requirement.
+- With centralized execution, specialists may supply bounded specifications, findings or textual proposals via authorized routes. The integration authority controls execution, accepted source and recovery records. Preserve actual contribution credit.
 
 ## 5. Evidence, verification and release
 - Define acceptance criteria, baseline, affected boundaries and rollback before consequential changes. Test through the actual user entry point where available. Separate prototype, local test, hosted QA, and released status; record what was verified and what was not.
@@ -33,8 +44,10 @@ Status: proposed global starter for owner review. It does not grant tool access,
 - Do not modify authoritative records, deployment settings, external communications or spending beyond approved scope. Stop on permission denial or uncertain destructive action; seek the necessary owner decision.
 
 ## 6. Portability
-- Use owner-controlled source, reproducible builds and the least necessary platform coupling. Establish clear boundaries between global rules, project-specific rules and provider adapters.
+- Keep an owner-controlled copy of the charter, project records and source. Recover them without external governance files. Keep optional tools separate from project rules.
 - Tool permissions and verification mechanisms vary by provider. Treat this document as portable governance, not a runtime enforcement implementation. Any claimed automatic loader, approval gate or runtime integration requires platform-specific verification.
+- Distinguish execution from conversation hosting. Record device, operator, remote service and workspace dependencies. Preserve portable governance records and recoverable handoffs with a practical migration path.
+- Cloud development does not authorize unnecessary provider dependencies in the delivered product. Keep adapters optional and identify configurations actually tested.
 
 ## GitHub contribution attribution
-- Every new agent-assisted commit records the actual contributing agent, platform and model when known. Credit a human as co-author only for a substantive contribution; record approval separately. Use verified, authorized Git identities and co-author trailers when supported. If the connector cannot set author identity, preserve the real authenticated author/committer and record contributions in the commit message. Never invent identities, expose private email, or rewrite existing history. Apply across all projects and agent charters.
+- Every new agent-assisted commit records the actual contributing agent, platform and model when known. Credit a human as co-author only for a substantive contribution; record approval separately. Use verified, authorized Git identities and co-author trailers when supported. If the connector cannot set author identity, preserve the real authenticated author/committer and record contributions in the commit message. Never invent identities, expose private email, or rewrite existing history. Apply within this project.

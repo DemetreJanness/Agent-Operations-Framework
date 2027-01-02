@@ -1,12 +1,11 @@
-# Sub-charter — template
+# Area assignment within one project
 
-Status: draft until owner or explicitly authorized parent lead approves within existing delegated scope. New or changed role assignments and material scope changes always require explicit human-owner approval; a parent lead cannot approve them on the owner's behalf.
+This optional form is a task record. It has no separate charter or approval chain. The lead may assign work only within existing delegated limits. The owner approves role changes and material scope changes.
 
-- Child ID and name:
-- Parent project and exact approved root charter revision:
-- Global charter revision:
-- Parent integration lead:
-- Child lead and permitted authority:
+- Area ID and name:
+- This project and its approved charter revision:
+- Project integration lead:
+- Area lead and permitted work:
 - Goal and non-goals:
 - Deliverables and acceptance criteria:
 - Exclusive or coordinated source areas:
@@ -15,7 +14,15 @@ Status: draft until owner or explicitly authorized parent lead approves within e
 - Required independent reviewer:
 - Permitted helpers (names, role records, scope, budget):
 - Data, environment, external communication, access and release limits:
+- Project arrangement and execution restrictions:
+- Approved host and context:
+- Source access boundaries:
+- Handoff route and recovery:
+- Project writing rule revision and individual acknowledgments:
+- Individual receipt references:
+- Activation authorization and scope:
+- Unverified capabilities and blocks:
 - Escalation and rollback:
-- Owner/parent approval record and exact child revision (record outside after saving):
+- Assignment approval and evidence in the project ledger:
 
-A sub-charter inherits every applicable restriction from the parent. It may narrow scope, but cannot expand access, spending, data sharing, authority or release permissions. Do not overwrite verified parent or sibling work. If the baseline changes or boundaries overlap, hold the affected changes and ask the integration lead to resolve them. Return source delta, tests, limitations, and recovery evidence to the shared custody ledger.
+Record an area assignment under this charter. Name its lead, scope, reviewer and handoff. It cannot create another authority or expand access, budget or release rights. Preserve other work. Stop on conflicts. Return changes, checks, limits and recovery evidence to the integration lead.
